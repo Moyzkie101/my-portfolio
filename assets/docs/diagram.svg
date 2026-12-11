@@ -1,0 +1,234 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 736 600" width="736" height="600" id="m60a24b__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#m60a24b__root{--m-text:#1f1f1f;--m-line:#545454;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#m60a24b__root.dark{--m-text:#e3e3e3;--m-line:#bfbfbf;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#m60a24b__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#m60a24b__root .annotation-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#m60a24b__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <g class="m-edge" id="m60a24b__edge__pt__a1__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="36.25" y2="47" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a3__0" data-role="connector">
+      <line x1="19.25" y1="69" x2="36.25" y2="69" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a4__0" data-role="connector">
+      <line x1="53.25" y1="91" x2="70.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a5__0" data-role="connector">
+      <line x1="87.25" y1="113" x2="104.25" y2="113" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a7__0" data-role="connector">
+      <line x1="87.25" y1="135" x2="104.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a9__0" data-role="connector">
+      <line x1="53.25" y1="157" x2="70.25" y2="157" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a11__0" data-role="connector">
+      <line x1="53.25" y1="179" x2="70.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a12__0" data-role="connector">
+      <line x1="87.25" y1="201" x2="104.25" y2="201" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a14__0" data-role="connector">
+      <line x1="19.25" y1="223" x2="36.25" y2="223" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a15__0" data-role="connector">
+      <line x1="53.25" y1="245" x2="70.25" y2="245" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a17__0" data-role="connector">
+      <line x1="53.25" y1="267" x2="70.25" y2="267" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a19__0" data-role="connector">
+      <line x1="53.25" y1="289" x2="70.25" y2="289" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a21__0" data-role="connector">
+      <line x1="53.25" y1="311" x2="70.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a23__0" data-role="connector">
+      <line x1="19.25" y1="333" x2="36.25" y2="333" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a24__0" data-role="connector">
+      <line x1="53.25" y1="355" x2="70.25" y2="355" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a26__0" data-role="connector">
+      <line x1="53.25" y1="377" x2="70.25" y2="377" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a27__0" data-role="connector">
+      <line x1="87.25" y1="399" x2="104.25" y2="399" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a29__0" data-role="connector">
+      <line x1="53.25" y1="421" x2="70.25" y2="421" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a30__0" data-role="connector">
+      <line x1="87.25" y1="443" x2="104.25" y2="443" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a32__0" data-role="connector">
+      <line x1="87.25" y1="465" x2="104.25" y2="465" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a34__0" data-role="connector">
+      <line x1="87.25" y1="487" x2="104.25" y2="487" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a36__0" data-role="connector">
+      <line x1="53.25" y1="509" x2="70.25" y2="509" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a37__0" data-role="connector">
+      <line x1="87.25" y1="531" x2="104.25" y2="531" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a39__0" data-role="connector">
+      <line x1="87.25" y1="553" x2="104.25" y2="553" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__a41__0" data-role="connector">
+      <line x1="19.25" y1="575" x2="36.25" y2="575" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__0" data-role="connector">
+      <line x1="19.25" y1="47" x2="19.25" y2="575" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__1" data-role="connector">
+      <line x1="53.25" y1="91" x2="53.25" y2="179" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__2" data-role="connector">
+      <line x1="53.25" y1="245" x2="53.25" y2="311" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__3" data-role="connector">
+      <line x1="53.25" y1="355" x2="53.25" y2="509" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__4" data-role="connector">
+      <line x1="87.25" y1="113" x2="87.25" y2="135" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__5" data-role="connector">
+      <line x1="87.25" y1="443" x2="87.25" y2="487" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="m60a24b__edge__pt__pt__6" data-role="connector">
+      <line x1="87.25" y1="531" x2="87.25" y2="553" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a0" data-role="annotation">
+      <text x="15" y="25" class="m-label t-label annotation-text" text-anchor="start">my-portfolio/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a1" data-role="annotation">
+      <text x="49" y="47" class="m-label t-label annotation-text" text-anchor="start">index.html</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a2" data-role="annotation">
+      <text x="253" y="47" class="m-label t-label annotation-text" text-anchor="start"># Main single-page layout (or entry point)</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a3" data-role="annotation">
+      <text x="49" y="69" class="m-label t-label annotation-text" text-anchor="start">assets/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a4" data-role="annotation">
+      <text x="83" y="91" class="m-label t-label annotation-text" text-anchor="start">images/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a5" data-role="annotation">
+      <text x="117" y="113" class="m-label t-label annotation-text" text-anchor="start">profile.webp</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a6" data-role="annotation">
+      <text x="253" y="113" class="m-label t-label annotation-text" text-anchor="start"># Optimized avatar/hero photo</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a7" data-role="annotation">
+      <text x="117" y="135" class="m-label t-label annotation-text" text-anchor="start">projects/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a8" data-role="annotation">
+      <text x="253" y="135" class="m-label t-label annotation-text" text-anchor="start"># Thumbnails &amp; screenshots for your work</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a9" data-role="annotation">
+      <text x="83" y="157" class="m-label t-label annotation-text" text-anchor="start">icons/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a10" data-role="annotation">
+      <text x="253" y="157" class="m-label t-label annotation-text" text-anchor="start"># Custom SVGs (GitHub, LinkedIn, tech stack icons)</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a11" data-role="annotation">
+      <text x="83" y="179" class="m-label t-label annotation-text" text-anchor="start">docs/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a12" data-role="annotation">
+      <text x="117" y="201" class="m-label t-label annotation-text" text-anchor="start">resume.pdf</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a13" data-role="annotation">
+      <text x="253" y="201" class="m-label t-label annotation-text" text-anchor="start"># Direct download link for recruiters</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a14" data-role="annotation">
+      <text x="49" y="223" class="m-label t-label annotation-text" text-anchor="start">css/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a15" data-role="annotation">
+      <text x="83" y="245" class="m-label t-label annotation-text" text-anchor="start">variables.css</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a16" data-role="annotation">
+      <text x="253" y="245" class="m-label t-label annotation-text" text-anchor="start"># Colors, typography, spacing, dark/light theme tokens</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a17" data-role="annotation">
+      <text x="83" y="267" class="m-label t-label annotation-text" text-anchor="start">reset.css</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a18" data-role="annotation">
+      <text x="253" y="267" class="m-label t-label annotation-text" text-anchor="start"># Browser style normalization</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a19" data-role="annotation">
+      <text x="83" y="289" class="m-label t-label annotation-text" text-anchor="start">layout.css</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a20" data-role="annotation">
+      <text x="253" y="289" class="m-label t-label annotation-text" text-anchor="start"># Grid, flexbox, sections, responsive breakpoints</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a21" data-role="annotation">
+      <text x="83" y="311" class="m-label t-label annotation-text" text-anchor="start">components.css</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a22" data-role="annotation">
+      <text x="253" y="311" class="m-label t-label annotation-text" text-anchor="start"># Buttons, project cards, modals, navbar</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a23" data-role="annotation">
+      <text x="49" y="333" class="m-label t-label annotation-text" text-anchor="start">js/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a24" data-role="annotation">
+      <text x="83" y="355" class="m-label t-label annotation-text" text-anchor="start">main.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a25" data-role="annotation">
+      <text x="253" y="355" class="m-label t-label annotation-text" text-anchor="start"># Entry point: initializes all modules on DOMContentLoaded</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a26" data-role="annotation">
+      <text x="83" y="377" class="m-label t-label annotation-text" text-anchor="start">data/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a27" data-role="annotation">
+      <text x="117" y="399" class="m-label t-label annotation-text" text-anchor="start">projects.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a28" data-role="annotation">
+      <text x="253" y="399" class="m-label t-label annotation-text" text-anchor="start"># Array of project objects (title, description, tags, links)</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a29" data-role="annotation">
+      <text x="83" y="421" class="m-label t-label annotation-text" text-anchor="start">components/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a30" data-role="annotation">
+      <text x="117" y="443" class="m-label t-label annotation-text" text-anchor="start">projectGrid.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a31" data-role="annotation">
+      <text x="253" y="443" class="m-label t-label annotation-text" text-anchor="start"># Renders project cards dynamically from projects.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a32" data-role="annotation">
+      <text x="117" y="465" class="m-label t-label annotation-text" text-anchor="start">modal.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a33" data-role="annotation">
+      <text x="253" y="465" class="m-label t-label annotation-text" text-anchor="start"># Handles "View Case Study" / project detail popups</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a34" data-role="annotation">
+      <text x="117" y="487" class="m-label t-label annotation-text" text-anchor="start">navbar.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a35" data-role="annotation">
+      <text x="253" y="487" class="m-label t-label annotation-text" text-anchor="start"># Mobile menu toggle &amp; active scroll spy</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a36" data-role="annotation">
+      <text x="83" y="509" class="m-label t-label annotation-text" text-anchor="start">utils/</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a37" data-role="annotation">
+      <text x="117" y="531" class="m-label t-label annotation-text" text-anchor="start">theme.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a38" data-role="annotation">
+      <text x="253" y="531" class="m-label t-label annotation-text" text-anchor="start"># Dark/light mode toggle + localStorage persistence</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a39" data-role="annotation">
+      <text x="117" y="553" class="m-label t-label annotation-text" text-anchor="start">form.js</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a40" data-role="annotation">
+      <text x="253" y="553" class="m-label t-label annotation-text" text-anchor="start"># Contact form validation &amp; submission (e.g., Formspree)</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a41" data-role="annotation">
+      <text x="49" y="575" class="m-label t-label annotation-text" text-anchor="start">README.md</text>
+    </g>
+    <g class="m-node m-note" id="m60a24b__note__a42" data-role="annotation">
+      <text x="253" y="575" class="m-label t-label annotation-text" text-anchor="start"># Live demo link, tech stack, and setup notes</text>
+    </g>
+  </g>
+</svg>

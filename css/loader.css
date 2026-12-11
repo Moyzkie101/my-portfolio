@@ -1,0 +1,44 @@
+:root {
+  color-scheme: dark;
+  background: #07111f;
+}
+
+body {
+  margin: 0;
+}
+
+.page-loader {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: grid;
+  place-items: center;
+  background: #07111f;
+}
+
+.page-loader__letter {
+  display: grid;
+  font: 800 clamp(7rem, 28vmin, 15rem) / 1 system-ui, sans-serif;
+}
+
+.page-loader__letter > span {
+  grid-area: 1 / 1;
+}
+
+.page-loader__outline {
+  color: transparent;
+  -webkit-text-stroke: 2px #82d9ff;
+}
+
+.page-loader__water {
+  color: transparent;
+  background: linear-gradient(180deg, #91f0ff 12%, #34c4ff 52%, #237be8 85%);
+  background-clip: text;
+  clip-path: polygon(0 100%, 100% 100%, 100% 100%, 0 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-loader__water {
+    clip-path: none;
+  }
+}
