@@ -48,4 +48,6 @@ function drawWave(now) {
     .finished.then(() => loader.remove());
 }
 
-requestAnimationFrame(drawWave);
+if (document.documentElement.dataset.view !== "controller") {
+  requestAnimationFrame(drawWave);
+}

@@ -1,0 +1,79 @@
+[data-controller-view],
+[data-view="controller"] [data-portfolio-view] {
+  display: none;
+}
+
+[data-view="controller"] [data-controller-view] {
+  display: block;
+}
+
+.controller {
+  max-inline-size: 34rem;
+  margin-inline: auto;
+  padding: 6rem 1.25rem 2rem;
+}
+
+.controller h1 {
+  margin-block: 0 1.25rem;
+  font-size: clamp(1.75rem, 5vw, 2.5rem);
+}
+
+.controller__setting {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 1rem;
+  border: 1px solid #294d65;
+  border-radius: 0.75rem;
+  background: #102338;
+  font-weight: 600;
+}
+
+.controller__control {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  color: #b6eaff;
+}
+
+.controller__control input {
+  appearance: none;
+  box-sizing: border-box;
+  display: grid;
+  align-items: center;
+  inline-size: 3rem;
+  block-size: 1.75rem;
+  margin: 0;
+  padding: 0.1875rem;
+  border: 1px solid #68849b;
+  border-radius: 1rem;
+  background: #2b4056;
+  cursor: pointer;
+}
+
+.controller__control input::before {
+  content: "";
+  inline-size: 1.125rem;
+  block-size: 1.125rem;
+  border-radius: 50%;
+  background: #f0f8ff;
+}
+
+.controller__control input:checked {
+  background: #91e4ff;
+}
+
+.controller__control input:checked::before {
+  justify-self: end;
+  background: #07111f;
+}
+
+.controller__control input:focus-visible {
+  outline: 2px solid #91e4ff;
+  outline-offset: 3px;
+}
+
+.controller__message {
+  color: #ffd0a1;
+}

@@ -4,16 +4,50 @@
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Portfolio</title>
+    <script>
+      if (new URLSearchParams(window.location.search).has("controller")) {
+        document.documentElement.dataset.view = "controller";
+        document.title = "Portfolio Controller";
+      }
+    </script>
     <link rel="stylesheet" href="css/loader.css">
+    <link rel="stylesheet" href="css/hero.css">
+    <link rel="stylesheet" href="css/controller.css">
+    <script src="js/components/status-display.js" defer></script>
     <script src="js/components/loader.js" defer></script>
   </head>
   <body>
-    <div class="page-loader" role="status" aria-label="Loading page">
-      <div class="page-loader__letter" aria-hidden="true">
-        <span class="page-loader__outline">C</span>
-        <span class="page-loader__water">C</span>
+    <main>
+      <div data-portfolio-view>
+        <div class="page-loader" role="status" aria-label="Loading page">
+          <div class="page-loader__letter" aria-hidden="true">
+            <span class="page-loader__outline">C</span>
+            <span class="page-loader__water">C</span>
+          </div>
+        </div>
+        <noscript><style>.page-loader { display: none; }</style></noscript>
+        <div class="status-hero">
+          <h1 class="status-hero__heading" data-status-hero>
+            <span class="status-hero__code">401</span>
+            <span class="status-hero__label">Unauthorized</span>
+          </h1>
+          <h1 class="status-hero__heading portfolio-heading" data-portfolio-hero hidden>Portfolio</h1>
+        </div>
       </div>
-    </div>
-    <noscript><style>.page-loader { display: none; }</style></noscript>
+      <div data-controller-view>
+        <a class="page-link" href="index.html">Back to portfolio</a>
+        <div class="controller">
+          <h1>Portfolio controller</h1>
+          <div class="controller__setting">
+            <label for="status-toggle">Show 401 Unauthorized</label>
+            <div class="controller__control">
+              <span data-status-state aria-hidden="true">On</span>
+              <input id="status-toggle" type="checkbox" role="switch" checked disabled>
+            </div>
+          </div>
+          <p class="controller__message" data-status-message role="status"></p>
+        </div>
+      </div>
+    </main>
   </body>
 </html>
